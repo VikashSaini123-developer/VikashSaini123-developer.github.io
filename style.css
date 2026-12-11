@@ -135,3 +135,224 @@ button:hover {
 #contact form button:hover {
   background-color: #0056b3;
 }
+
+/* Projects Section */
+#projects {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#projects h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.project {
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+}
+
+.project h3 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.project p {
+    color: #333;
+}
+
+/* Professional Project Buttons */
+.project a {
+    display: inline-block;
+    background: #007bff;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.project a:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+.project {
+    border: 1px solid #e0e0e0;
+}
+
+#projects {
+    scroll-margin-top: 30px;
+}
+
+/* Professional Navigation Menu */
+nav {
+    background: #12345a;
+    padding: 15px;
+    margin: 15px auto;
+    border-radius: 10px;
+    max-width: 700px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    padding: 8px 12px;
+    display: inline-block;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #007bff;
+    color: white;
+}
+
+/* Professional Header Design */
+header {
+    background: #12345a;
+    color: white;
+    padding: 35px 20px;
+    margin-bottom: 20px;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: white;
+    font-size: 18px;
+}
+
+/* Professional About and Skills Design */
+
+#about,
+#skills {
+    background: white;
+    max-width: 850px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 35px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+}
+
+#about h2,
+#skills h2 {
+    color: #12345a;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+#about p,
+#skills p {
+    color: #333;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+#skills p {
+    background: #eaf4ff;
+    padding: 12px;
+    margin: 12px auto;
+    max-width: 500px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#skills p:hover {
+    background: #007bff;
+    color: white;
+}
+
+/* Professional Contact Section */
+
+#contact {
+    background: white;
+    max-width: 750px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 35px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    box-sizing: border-box;
+}
+
+#contact h2 {
+    color: #12345a;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#contact form {
+    max-width: 550px;
+    margin: auto;
+    text-align: left;
+}
+
+#contact label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #12345a;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+#contact textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#contact button {
+    background: #007bff;
+    color: white;
+    padding: 13px 28px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#contact button:hover {
+    background: #0056b3;
+    transform: translateY(-2px);
+}
